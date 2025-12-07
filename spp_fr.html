@@ -1,0 +1,293 @@
+<HTML>
+<HEAD>
+	<TITLE></TITLE>
+	<META name="description" content="">
+	<META name="keywords" content="">
+	<META name="generator" content="">
+	<!--[if IE]><script type="text/javascript" src="excanvas.js"></script><![endif]-->
+	<SCRIPT LANGUAGE = Javascript SRC = graph.js></SCRIPT>
+	<SCRIPT LANGUAGE = Javascript SRC = comment_fr.js></SCRIPT>
+	<SCRIPT LANGUAGE = Javascript SRC = spp.js></SCRIPT>
+	<!-- deactivate return key -->
+	<script language=javascript type=text/javascript> 
+		function stopRKey(evt) { 
+			var evt = (evt) ? evt : ((event) ? event : null); 
+			var node = (evt.target) ? evt.target : ((evt.srcElement) ? evt.srcElement : null); 
+			if ((evt.keyCode == 13) && (node.type=="text"))  {return false;} 
+		} 
+		document.onkeypress = stopRKey; 
+	</script>
+	<style type=text/css>
+	<!--
+	input{
+	font-family:arial;
+	font-size:8pt;
+	}
+	.result{
+	background-color:rgb(190,180,200);
+	font-size:8pt;
+	}
+	-->
+	</style>
+</HEAD>
+
+
+
+<BODY  BGCOLOR="#000000" TEXT="white" LINK="#9966CC" ALINK="#FFFFFF" onload="main(form,1);">
+
+
+<!-- FORM -->
+<FORM NAME="form" ACTION=''>
+
+<!-- PANTABLE -->
+<table border=0>
+
+	<!-- line B ---------------------------------------------------------------------------------------------- -->
+	<tr>
+		<td width=20>
+		</td>
+		
+		<!-- cell B1 -->
+		<td width=150 valign=top>
+		<img src="spp.jpg" width="120" height="228" border=0><br>
+		<br>
+		<br><br><br><br><br>
+		
+		<font size=2 face=arial>
+		<a href="sppmanual_fr.html" target=new >> Manuel</a><br>
+		<a href="sppfaq_fr.html" target=new >> FAQ</a><br>
+		<a href="sppformulae.html" target=new >> Formules</a><br>
+		<a href="sppupdates.html" target=new >> Updates</a><br>
+		<a href="sppgallery.html" target=new >> Gallerie DIY</a><br>
+		<br>
+		<a href="spp.html">> English version</a><br>
+		<br>
+		<br>
+		Questions, commentaires, bugs : <br>
+		<img src="mailbox.gif" width="145" height="23" border=0><br>
+		<br>
+		
+
+		</font>
+		</td>
+		<!-- cell B1 end -->
+		
+		<!-- cell B2 -->
+		<td>
+		
+<!-- computation TABLE ------------------------- -->
+<table border=0 cellpadding=0 cellspacing=1>
+	<tr>
+		<td height=30 colspan=9 align=center valign=top><font size=3 color=white face=palatino><i>... La conception d'a&eacute;romod&egrave;les enfin conviviale ... </i></td>
+	</tr>
+	<tr>
+		<td colspan=5 align=center ><font size=4 color=white face=arial>ENTREES
+			<INPUT TYPE=button VALUE="effacer" onMousedown="reset(this.form)" onMouseup="main(this.form,0)"></td>
+		<td width=40></td>
+		<td colspan=2 align=center><font size=4 color=white face=arial>SORTIES</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td height=10></td>
+	</tr>
+	<tr>
+		<td colspan=5><font size=2 color=white face=arial>Dimensions de l'aile (cm)</td>
+		<td></td>
+		<td><font size=2 color=white face=arial>envergure</td>
+		<td><input type=text name=wspan size=4 readonly class=result></td>
+		<td><font size=2 color=white face=arial>cm</td>
+	</tr>
+	
+	<tr>
+		<td><font size=2 color=white face=arial>cordes</td>
+		<td><input type=text name=wc1 size=3 onChange="main(this.form,0)" tabindex=1></td>
+		<td><input type=text name=wc2 size=3 onChange="main(this.form,0)" tabindex=1></td>
+		<td><input type=text name=wc3 size=3 onChange="main(this.form,0)" tabindex=1></td>
+		<td><input type=text name=wc4 size=3 onChange="main(this.form,0)" tabindex=1></td>
+		<td></td>
+		<td><font size=2 color=white face=arial style="white-space: nowrap;">surface alaire</td>
+		<td><input type=text name=warea size=4 readonly class=result></td>
+		<td><font size=2 color=white face=arial>dm<sup>2</sup></td>
+	</tr>
+	<tr>
+		<td><font size=2 color=white face=arial style="white-space: nowrap;">env. pan.</td>
+		<td><input type=text name=wsp1 size=3 onChange="main(this.form,0)" tabindex=1></td>
+		<td><input type=text name=wsp2 size=3 onChange="main(this.form,0)" tabindex=1></td>
+		<td><input type=text name=wsp3 size=3 onChange="main(this.form,0)" tabindex=1></td>
+		<td></td>
+		<td></td>
+		<td><font size=2 color=white face=arial style="white-space: nowrap;">allongement</td>
+		<td><input type=text name=wasprat size=4 readonly class=result></td>
+		<td><font size=2 color=white face=arial></td>
+	</tr>
+	<tr>
+		<td><font size=2 color=white face=arial>fl&egrave;ches</td>
+		<td><input type=text name=wsw1 size=3 onChange="main(this.form,0)" tabindex=1></td>
+		<td><input type=text name=wsw2 size=3 onChange="main(this.form,0)" tabindex=1></td>
+		<td><input type=text name=wsw3 size=3 onChange="main(this.form,0)" tabindex=1></td>
+		<td></td>
+		<td></td>
+		<td><font size=2 color=white face=arial style="white-space: nowrap;">corde a&eacute;ro. moy.</td>
+		<td><input type=text name=wmac size=4 readonly class=result></td>
+		<td><font size=2 color=white face=arial>cm</td>
+	</tr>
+	<tr>
+		<td height=20></td>
+	</tr>
+	<tr>
+		<td><font size=2 color=white face=arial>CG &agrave;</td>
+		<td colspan=4><input type=text name=cg value=33 size=4 onChange="main(this.form,0)" tabindex=1>
+			<font size=2 color=white face=arial>% C.A.M.</td>
+		<td></td>
+		<td><font size=2 color=white face=arial style="white-space: nowrap;">CG &agrave; l'emplanture</td>
+		<td><input type=text name=cgle size=4 readonly class=result></td>
+		<td><font size=2 color=white face=arial>cm</td>
+	</tr>
+	<tr>
+		<td height=20></td>
+	</tr>
+	<tr>
+		<td colspan=5 height=28><font size=2 color=white face=arial>Dimensions du stab (cm)</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td><font size=2 color=white face=arial>cordes</td>
+		<td><input type=text name=stic size=3 onChange="main(this.form,0)" tabindex=1></td>
+		<td><input type=text name=stoc size=3 onChange="main(this.form,0)" tabindex=1></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td><font size=2 color=white face=arial style="white-space: nowrap;">volume de stab</td>
+		<td><input type=text name=stvol size=4 readonly class=result></td>
+		<td><font size=2 color=white face=arial></td>
+	</tr>
+	<tr>
+		<td><font size=2 color=white face=arial style="white-space: nowrap;">env. pan.</td>
+		<td><input type=text name=stsp size=3 onChange="main(this.form,0)" tabindex=1></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td><font size=2 color=white face=arial style="white-space: nowrap;">limite arri&egrave;re CG</td>
+		<td><input type=text name=cglim size=4 readonly class=result></td>
+		<td><font size=2 color=white face=arial>cm</td>
+	</tr>
+	<tr>
+		<td><font size=2 color=white face=arial>fl&egrave;che</td>
+		<td><input type=text name=stsw size=3 onChange="main(this.form,0)" tabindex=1></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td><font size=2 color=white face=arial style="white-space: nowrap;">marge statique</td>
+		<td><input type=text name=smarg size=4 readonly class=result></td>
+		<td><font size=2 color=white face=arial>%</td>
+	</tr>
+	<tr>
+		<td><font size=2 color=white face=arial style="white-space: nowrap;">bras levier</td>
+		<td colspan=4><input type=text name=stlev size=4 onChange="main(this.form,0)" tabindex=1>
+			<font size=2 color=white face=arial>cm (BA &agrave; BA)</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td><font size=2 color=white face=arial style="white-space: nowrap;">charge alaire</td>
+		<td><input type=text name=wload size=4 readonly class=result></td>
+		<td><font size=2 color=white face=arial>g/dm<sup>2</sup></td>
+	</tr>
+	<tr>
+		<td colspan=2><font size=2 face=arial style="white-space: nowrap;">Type d'a&eacute;ronef</td>
+		<td colspan=3><select name=airtyp onChange="main(this.form,0)">
+			<option selected> planeur <option> avion </select></td>
+		<td></td>
+		<td><font size=2 color=white face=arial style="white-space: nowrap;">vitesse mini</td>
+		<td><input type=text name=vmin size=4 readonly class=result></td>
+		<td><font size=2 color=white face=arial>km/h</td>
+	</tr>
+	<tr>
+		<td><font size=2 color=white face=arial>Masse</td>
+		<td colspan=4><input type=text name=mass size=4 onChange="main(this.form,0)" tabindex=1>
+			<font size=2 color=white face=arial>g</td>
+		<td></td>
+		<td><font size=2 color=white face=arial style="white-space: nowrap;">finesse max</td>
+		<td><input type=text name=fmax size=4 readonly class=result></td>
+		<td><font size=2 color=white face=arial></td>
+	</tr>
+	<tr>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td align=right><font size=2 color=white face=arial style="white-space: nowrap;"> - &agrave; vitesse</td>
+		<td><input type=text name=vfmax size=4 readonly class=result></td>
+		<td><font size=2 color=white face=arial>km/h</td>
+	</tr>
+	<tr>
+		<td colspan=2><font size=2 face=arial style="white-space: nowrap;">Type de moteur</td>
+		<td colspan=3><select name=motyp onChange="main(this.form,0)">
+			<option selected> brushless <option> charbons </select></td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td><font size=2 color=white face=arial>tension</td>
+		<td colspan=4><input type=text name=volt size=4 onChange="main(this.form,0)" tabindex=1>
+			<font size=2 color=white face=arial>V</td>
+		<td></td>
+		<td><font size=2 color=white face=arial style="white-space: nowrap;">puissance fournie</td>
+		<td><input type=text name=pl_inpow size=4 readonly class=result></td>
+		<td><font size=2 color=white face=arial>W</td>
+	</tr>
+	<tr>
+		<td><font size=2 color=white face=arial>intensit&eacute;</td>
+		<td colspan=4><input type=text name=amps size=4 onChange="main(this.form,0)" tabindex=1>
+			<font size=2 color=white face=arial>A</td>
+		<td></td>
+		<td><font size=2 color=white face=arial>recommand&eacute;e</td>
+		<td colspan=2 style="white-space: nowrap;"><input type=text name=su_inpow size=9 readonly class=result> 
+			<font size=2 color=white face=arial>W</td>
+	</tr>
+</table>
+<!-- computation TABLE END --------------------- -->		
+		
+		</td>
+		<!-- cell B2 end -->
+		
+		<!-- cell B3 -->
+		<td align=right>
+			<canvas border=0 id="canvas" width="300" height="450"></canvas>
+			<!--hidden image used for canvas background -->
+			<br>
+			<img id="pinup" src="pinup.jpg" width="300" height="0" border=0 style="visibility:hidden;">
+			<br>
+			<font size=2 face=arial>Dessiner fuselage</font>
+			<input type=checkbox checked name=fuse onClick="main(this.form,0)">
+			<br>
+			<textarea name=comments cols=40 rows=4 readonly class=result></textarea><br>
+		</td>
+		<!-- cell B3 end -->
+	</tr>
+	<!-- line B end -->
+	
+</table>
+<!-- PANTABLE end ---------------------------------------------------------------------------------------------- -->
+
+
+</form>
+
+<!-- FORM END -->
+</BODY>
+</HTML>
